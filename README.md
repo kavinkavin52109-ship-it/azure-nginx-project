@@ -13,3 +13,6 @@ This project shows how to create a Virtual Machine in Azure using Azure CLI, dep
 - Nginx Web Server
 - GitHub for version control
 
+# azure-nginx-project
+Automated Azure VM Deployment with Nginx using Bash Scripting
+
